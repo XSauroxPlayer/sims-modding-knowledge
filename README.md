@@ -1,5 +1,7 @@
 # Sims Modding Knowledge
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 A searchable set of notes on modding The Sims 3, with the parts of The Sims 2 and The Sims 4 that matter when
 converting content to The Sims 3. It covers animation clips (CLIP), Jazz state machines, rigs, IK and slots, object
 creation, script modding, tuning, and TS2 formats.
@@ -67,3 +69,7 @@ or just point your agent at `SKILL.md`. `AGENTS.md` points agents that open the 
 
 ## Licence
 Original text: CC BY-SA 4.0. Code in `tools/`: MIT. Details in `LICENSE`. Third-party material keeps its own terms.
+
+## Support
+
+This project is free. If it is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/xsauroxplayer).
